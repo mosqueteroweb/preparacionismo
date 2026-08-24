@@ -4,6 +4,14 @@ Nudos, ganzúas y bricolaje de emergencia:
 
 <div class="grid cards" markdown>
 
+- [__12 nudos resistentes que todos deberían conocer__](12-nudos-resistentes-que-todos-deberian-conocer.md)
+
+    ---
+
+    12 nudos visuales para toldos/tarps, leña, remolque, unión de cuerdas y escape.
+
+    [:octicons-arrow-right-24: Leer](12-nudos-resistentes-que-todos-deberian-conocer.md)
+
 - [__15 trucos con bridas (cable ties) que todos deberían conocer__](15-trucos-con-bridas-cable-ties-que-todos-deberian-conocer.md)
 
     ---
@@ -11,6 +19,14 @@ Nudos, ganzúas y bricolaje de emergencia:
     15 trucos con bridas (cable ties) que todos deberían conocer.
 
     [:octicons-arrow-right-24: Leer](15-trucos-con-bridas-cable-ties-que-todos-deberian-conocer.md)
+
+- [__5 nudos de cuerda para el día a día__](5-nudos-de-cuerda-para-el-dia-a-dia.md)
+
+    ---
+
+    5 nudos clave para sacos de provisiones, viento en toldos y unión de estructuras.
+
+    [:octicons-arrow-right-24: Leer](5-nudos-de-cuerda-para-el-dia-a-dia.md)
 
 - [__Abrir cualquier cerradura con cerillas sin llave__](abrir-cualquier-cerradura-con-cerillas-sin-llave.md)
 
