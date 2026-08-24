@@ -20,14 +20,6 @@ Primeros auxilios, botiquines y manuales:
 
     [:octicons-arrow-right-24: Leer](como-usar-una-gasa-hemostatica.md)
 
-- [__Descompresión vertebral y salud de la espalda__](descompresion-vertebral-colgarse.md)
-
-    ---
-
-    Técnica de suspensión y tracción gravitacional para descomprimir discos y aliviar la columna.
-
-    [:octicons-arrow-right-24: Leer](descompresion-vertebral-colgarse.md)
-
 - [__Heridas y hemorragias__](heridas-y-hemorragias.md)
 
     ---
