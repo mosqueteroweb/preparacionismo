@@ -64,3 +64,14 @@ Este repositorio contiene la wiki **Wiki Preparacionismo** (**Wiki Prep**), cons
    - Ejecutar `mkdocs build` para verificar que la compilación concluye sin errores ni enlaces rotos.
 2. **Publicación automática**:
    - Al hacer `git push` a la rama `main`, el workflow `.github/workflows/build.yml` compila el sitio y lo publica en `https://mosqueteroweb.github.io/preparacionismo/`.
+
+---
+
+## ⚡ Regla Permanente de Flujo Completo
+- Al añadir o actualizar contenido en la wiki:
+  1. Crear el artículo y descargar los recursos multimedia necesarios en local.
+  2. Indexar la tarjeta en el `index.md` de la sección y `.pages`.
+  3. Validar la compilación con `mkdocs build`.
+  4. **Ejecutar siempre en local y subir a GitHub (`git add`, `git commit`, `git push origin main`) de forma directa y automática, sin preguntar.**
+  5. **Entregar siempre al usuario el enlace web directo al artículo publicado.**
+
