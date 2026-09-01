@@ -100,4 +100,12 @@ Nudos, ganzúas y bricolaje de emergencia:
 
     [:octicons-arrow-right-24: Leer](trucos-de-vida-utiles.md)
 
+- [__Cómo abren los bomberos puertas cerradas en segundos__](apertura-puertas-emergencia-bomberos.md)
+
+    ---
+
+    Técnicas de apertura rápida no destructiva (bypass) en resbalones y cerrojos basculantes, y cómo proteger tu vivienda.
+
+    [:octicons-arrow-right-24: Leer](apertura-puertas-emergencia-bomberos.md)
+
 </div>
