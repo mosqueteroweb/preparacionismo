@@ -36,4 +36,12 @@ Luz, nevera, comunicaciones y calefacción sin red:
 
     [:octicons-arrow-right-24: Leer](que-tener-en-casa-si-se-corta-la-luz-72h.md)
 
+- [__Vela infinita casera con arroz, agua y aceite__](vela-infinita-casera-arroz-aceite-apagon.md)
+
+    ---
+
+    Lámpara de emergencia inagotable y autoextinguible con arroz, agua, aceite y un bastoncillo.
+
+    [:octicons-arrow-right-24: Leer](vela-infinita-casera-arroz-aceite-apagon.md)
+
 </div>
