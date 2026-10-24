@@ -4,6 +4,14 @@ Nudos, ganzúas y bricolaje de emergencia:
 
 <div class="grid cards" markdown>
 
+- [__2 Técnicas geniales de nudos: Amarre a clavo y anclaje de anilla__](tecnicas-geniales-nudos-amarre-clavo-anilla.md)
+
+    ---
+
+    Métodos rápidos y autoblocantes para fijar cuerdas a clavos sin deslizamiento y anclar argollas con firmeza.
+
+    [:octicons-arrow-right-24: Leer](tecnicas-geniales-nudos-amarre-clavo-anilla.md)
+
 - [__12 nudos resistentes que todos deberían conocer__](12-nudos-resistentes-que-todos-deberian-conocer.md)
 
     ---
