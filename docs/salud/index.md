@@ -84,4 +84,12 @@ Primeros auxilios, botiquines y manuales:
 
     [:octicons-arrow-right-24: Leer](como-reconocer-un-infarto-y-actuar-si-estas-solo.md)
 
+- [__Cómo ajustar una mascarilla quirúrgica para lograr un sellado hermético__](como-ajustar-mascarilla-quirurgica-cierre-hermetico.md)
+
+    ---
+
+    Técnica de nudo y pliegue (knot and tuck) para eliminar huecos laterales y mejorar la protección respiratoria.
+
+    [:octicons-arrow-right-24: Leer](como-ajustar-mascarilla-quirurgica-cierre-hermetico.md)
+
 </div>
