@@ -4,6 +4,14 @@ Nudos, ganzúas y bricolaje de emergencia:
 
 <div class="grid cards" markdown>
 
+- [__Inventario y auditoría de mochila de emergencia 72 horas__](inventario-mochila-emergencia-72h.md)
+
+    ---
+
+    Desglose real por compartimentos de una mochila táctica 72 h, ausencias críticas, recomendaciones de seguridad y mantenimiento semestral.
+
+    [:octicons-arrow-right-24: Leer](inventario-mochila-emergencia-72h.md)
+
 - [__2 Técnicas geniales de nudos: Amarre a clavo y anclaje de anilla__](tecnicas-geniales-nudos-amarre-clavo-anilla.md)
 
     ---
